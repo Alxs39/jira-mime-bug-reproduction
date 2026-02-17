@@ -1,0 +1,12 @@
+{
+  "name": "jira-mime-bug-reproduction",
+  "version": "1.0.0",
+  "description": "Minimal reproduction case for jira.js v5.x mime.getType bug",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "dependencies": {
+    "jira.js": "^5.3.0"
+  }
+}
